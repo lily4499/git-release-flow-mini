@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 if [[ "${1:-}" == "--version" ]]; then
-  echo "1.0.0"
+  echo "v1.0.0"
   exit 0
 fi
 echo "Hello v1"
